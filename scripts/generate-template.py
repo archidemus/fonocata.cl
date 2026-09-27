@@ -837,7 +837,7 @@ def make_closing_slide(prs):
     # Contact info
     contact_items = [
         "📧  catalina.orellanamol@gmail.com",
-        "📱  +56 9 5632 0835 (WhatsApp)",
+        "📱  +56 9 9813 2865 (WhatsApp)",
         "🌐  fonocata.cl",
         "📸  @fonocata.cl",
     ]

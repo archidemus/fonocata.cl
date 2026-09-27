@@ -8,27 +8,27 @@
 
 ## Producto principal (Crédito Consumo)
 
-| Campo | Valor |
-|-------|-------|
-| Número del Producto | 035199169793012268 |
-| Plazo del Crédito Pendiente (meses) | **13** |
-| Número Cuota | **5/18** |
-| Saldo del Crédito | **$1.911.686** |
-| Valor de la Cuota (pesos) | **$136.549** |
-| Valor de la Última Cuota (pesos) | $136.549 |
-| Fecha Próximo Pago | 06/07/2026 |
-| Costo Total de Prepago | $1.662.747 |
+| Campo                               | Valor              |
+| ----------------------------------- | ------------------ |
+| Número del Producto                 | 035199169793012268 |
+| Plazo del Crédito Pendiente (meses) | **13**             |
+| Número Cuota                        | **5/18**           |
+| Saldo del Crédito                   | **$1.911.686**     |
+| Valor de la Cuota (pesos)           | **$136.549**       |
+| Valor de la Última Cuota (pesos)    | $136.549           |
+| Fecha Próximo Pago                  | 06/07/2026         |
+| Costo Total de Prepago              | $1.662.747         |
 
 ## Historial de pago
 
-| Campo | Valor |
-|-------|-------|
-| Número de Cuotas Pagadas | 4 |
+| Campo                                | Valor |
+| ------------------------------------ | ----- |
+| Número de Cuotas Pagadas             | 4     |
 | Número de Cuotas Vencidas no Pagadas | **0** |
-| Monto Vencido no Pagado | $0 |
-| Monto Cargado por Atrasos | $0 |
-| Cobranza | $0 |
-| Monto Total Atrasado | $0 |
+| Monto Vencido no Pagado              | $0    |
+| Monto Cargado por Atrasos            | $0    |
+| Cobranza                             | $0    |
+| Monto Total Atrasado                 | $0    |
 
 ## Costos asociados
 

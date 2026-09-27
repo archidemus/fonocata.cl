@@ -122,22 +122,23 @@ spacing:
 
 ## Brand & Style
 
-The design system is built on a foundation of empathy, professionalism, and warmth, specifically tailored for a speech therapy (fonoaudióloga) practice. The brand personality is approachable yet clinical, ensuring patients and families feel both supported and confident in the expertise provided. 
+The design system is built on a foundation of empathy, professionalism, and warmth, specifically tailored for a speech therapy (fonoaudióloga) practice. The brand personality is approachable yet clinical, ensuring patients and families feel both supported and confident in the expertise provided.
 
 The design style follows a **Modern Soft-Minimalism** approach. It utilizes generous whitespace to reduce cognitive load—essential for users seeking therapy services—while incorporating subtle **Glassmorphism** and soft tonal layering. The aesthetic avoids harsh edges and aggressive contrasts, opting instead for a calming, rhythmic interface that feels "human" and fluid. This is achieved through the use of soft pastel transitions, rounded geometries, and high-quality, legible typography.
 
 ## Colors
 
-This design system employs a palette of "Professional Pastels." The primary color is a soft lavender (#C084FC), chosen for its associations with creativity and tranquility. The secondary pink (#FBCFE8) provides a warm, nurturing accent, ideal for pediatric and elderly care contexts. 
+This design system employs a palette of "Professional Pastels." The primary color is a soft lavender (#C084FC), chosen for its associations with creativity and tranquility. The secondary pink (#FBCFE8) provides a warm, nurturing accent, ideal for pediatric and elderly care contexts.
 
 The color logic follows a 60-30-10 rule:
+
 - **60% (Base):** #F8FAFC serves as the primary canvas, providing a crisp, clean medical feel without the sterile coldness of pure white.
 - **30% (Support):** Lavender and Pink are used for interactive elements, soft containers, and decorative flourishes.
 - **10% (Emphasis):** Deep Slate (#0F172A) is reserved strictly for high-contrast typography and essential functional icons to ensure accessibility.
 
 ## Typography
 
-The typography strategy pairs the friendly, rounded terminals of **Nunito Sans** for headings with the systematic clarity of **Inter** for body text. 
+The typography strategy pairs the friendly, rounded terminals of **Nunito Sans** for headings with the systematic clarity of **Inter** for body text.
 
 **Headlines:** Nunito Sans conveys a gentle, approachable voice. Use tighter letter-spacing for larger display sizes to maintain a modern look.
 **Body & Data:** Inter is used for all functional text to ensure maximum legibility across different screen densities. Its neutral character balances the "playfulness" of the lavender and pink palette, maintaining professional authority.
@@ -145,7 +146,7 @@ The typography strategy pairs the friendly, rounded terminals of **Nunito Sans**
 
 ## Layout & Spacing
 
-This design system utilizes a **Fluid-Responsive Grid** centered on a 4px baseline unit. 
+This design system utilizes a **Fluid-Responsive Grid** centered on a 4px baseline unit.
 
 - **Mobile:** A 4-column grid with 20px side margins and 16px gutters. Mobile layouts should prioritize vertical stacking and easily tappable "thumb-zones."
 - **Tablet:** An 8-column grid with 32px margins. Components can begin to sit side-by-side (e.g., card grids).

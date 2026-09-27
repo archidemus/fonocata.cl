@@ -46,7 +46,7 @@ src/
 
 ## Datos de contacto
 
-- WhatsApp: +56 9 5632 0835
+- WhatsApp: +56 9 9813 2865
 - Email: catalina.orellanamol@gmail.com
 - Instagram: [@fonocata.cl](https://instagram.com/fonocata.cl)
 - LinkedIn: [catalina-orellana-molnar](https://www.linkedin.com/in/catalina-orellana-molnar-16028022b/)

@@ -7,20 +7,20 @@
 
 ## Deuda demandada (Formulario 34)
 
-| Form. | Folio | Fecha Giro/Emisión | Vencimiento Legal | Periodo | Valor Adeudado | Naturaleza |
-|:-----:|:-----:|:------------------:|:-----------------:|:-------:|---------------:|------------|
-| 34 | 582865 | 04-12-2024 | 04-12-2024 | — | **$14.152.803** | CRED CAE L20027 |
+| Form. | Folio  | Fecha Giro/Emisión | Vencimiento Legal | Periodo |  Valor Adeudado | Naturaleza      |
+| :---: | :----: | :----------------: | :---------------: | :-----: | --------------: | --------------- |
+|  34   | 582865 |     04-12-2024     |    04-12-2024     |    —    | **$14.152.803** | CRED CAE L20027 |
 
 > ⚠️ El valor de **$14.152.803** corresponde al **giro del 04/12/2024** (no es una cifra reciente). Posteriormente la deuda creció a **$15.038.642** por reajustes e intereses (ver extracción 10).
 
 ## Mandamiento de ejecución y embargo
 
-| Dato | Valor |
-|------|-------|
-| Expediente | **N° 19359-2026** |
-| Fecha resolución | **PROVIDENCIA, 03 de junio de 2026** |
-| Código verificación TGR | 202606-D4580D-B511-4B6F57 |
-| Firma | PIA NATALIA JALILIE OSSES, Director Regional Tesorero |
+| Dato                    | Valor                                                 |
+| ----------------------- | ----------------------------------------------------- |
+| Expediente              | **N° 19359-2026**                                     |
+| Fecha resolución        | **PROVIDENCIA, 03 de junio de 2026**                  |
+| Código verificación TGR | 202606-D4580D-B511-4B6F57                             |
+| Firma                   | PIA NATALIA JALILIE OSSES, Director Regional Tesorero |
 
 ### Resolución (textual, resumida)
 

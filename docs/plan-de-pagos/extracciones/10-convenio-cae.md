@@ -4,26 +4,26 @@
 
 ## Propuesta de convenio
 
-| Concepto | Valor |
-|----------|------:|
-| Deuda al día de hoy | **$15.038.642** |
-| Monto del Convenio | $4.991.052 |
-| Ingreso anual año anterior | $20.822.862 |
-| Saldo Deudor | $10.047.590 |
-| Cuotas | **23 mensuales** |
-| Valor Cuota | **$173.524** |
-| **Cuota Pie (activación)** | **$1.000.000** |
+| Concepto                   |            Valor |
+| -------------------------- | ---------------: |
+| Deuda al día de hoy        |  **$15.038.642** |
+| Monto del Convenio         |       $4.991.052 |
+| Ingreso anual año anterior |      $20.822.862 |
+| Saldo Deudor               |      $10.047.590 |
+| Cuotas                     | **23 mensuales** |
+| Valor Cuota                |     **$173.524** |
+| **Cuota Pie (activación)** |   **$1.000.000** |
 
 ## Texto destacado (textual)
 
 > ✅ Incluye 1 deudas CAE
 > ✅ 23 Cuotas Mensuales
-> ✅ Valor Cuota $173.524 (*)
-> Activa tu convenio pagando $1.000.000 Cuota Pie (**)
+> ✅ Valor Cuota $173.524 (\*)
+> Activa tu convenio pagando $1.000.000 Cuota Pie (\*\*)
 
-> (*) El valor cuota propuesto se determina según un porcentaje de sus ingresos y por tanto, este convenio de pago **no está saldando toda la deuda** que posee con concepto CAE.
+> (\*) El valor cuota propuesto se determina según un porcentaje de sus ingresos y por tanto, este convenio de pago **no está saldando toda la deuda** que posee con concepto CAE.
 
-> (**) El valor cuota no puede ser menor a 1 UTM, por tanto el convenio de pago puede calcularse en menos cuotas. Su valor de cuota de pie no puede ser menor a una UTM.
+> (\*\*) El valor cuota no puede ser menor a 1 UTM, por tanto el convenio de pago puede calcularse en menos cuotas. Su valor de cuota de pie no puede ser menor a una UTM.
 
 ## Verificación aritmética
 

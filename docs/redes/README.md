@@ -2,17 +2,17 @@
 
 ## Perfiles activos
 
-| Red | Handle/URL | Estado |
-|-----|-----------|--------|
-| Instagram | [@fonocata.cl](https://instagram.com/fonocata.cl) | Activo |
-| LinkedIn | [catalina-orellana-molnar](https://www.linkedin.com/in/catalina-orellana-molnar-16028022b/) | Activo |
-| Sitio web | [fonocata.cl](https://fonocata.cl) | Activo |
-| WhatsApp | +56 9 5632 0835 | Activo (CTA principal) |
+| Red       | Handle/URL                                                                                  | Estado                 |
+| --------- | ------------------------------------------------------------------------------------------- | ---------------------- |
+| Instagram | [@fonocata.cl](https://instagram.com/fonocata.cl)                                           | Activo                 |
+| LinkedIn  | [catalina-orellana-molnar](https://www.linkedin.com/in/catalina-orellana-molnar-16028022b/) | Activo                 |
+| Sitio web | [fonocata.cl](https://fonocata.cl)                                                          | Activo                 |
+| WhatsApp  | +56 9 9813 2865                                                                             | Activo (CTA principal) |
 
 ## Contacto
 
 - **Email**: catalina.orellanamol@gmail.com
-- **Teléfono**: +56 9 5632 0835
+- **Teléfono**: +56 9 9813 2865
 
 ## Instagram — Estrategia
 

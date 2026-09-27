@@ -24,16 +24,16 @@ Catalina Orellana Molnar | Fonoaudióloga
 
 ## Paleta de colores
 
-| Color | Hex | Uso |
-|-------|-----|-----|
-| Púrpura principal | `#C084FC` (purple-400) | Acentos, CTAs, links |
-| Púrpura oscuro | `#A855F7` | Hover, elementos activos |
-| Rosa claro | `#FBCFE8` (pink-200) | Botones CTA suaves |
-| Azul claro | `#93C5FD` (blue-300) | Gradientes, acentos secundarios |
-| Slate 800 | `#1E293B` | Texto principal |
-| Slate 600 | `#475569` | Texto secundario |
-| Slate 50 | `#F8FAFC` | Fondos claros |
-| Blanco | `#FFFFFF` | Tarjetas, secciones |
+| Color             | Hex                    | Uso                             |
+| ----------------- | ---------------------- | ------------------------------- |
+| Púrpura principal | `#C084FC` (purple-400) | Acentos, CTAs, links            |
+| Púrpura oscuro    | `#A855F7`              | Hover, elementos activos        |
+| Rosa claro        | `#FBCFE8` (pink-200)   | Botones CTA suaves              |
+| Azul claro        | `#93C5FD` (blue-300)   | Gradientes, acentos secundarios |
+| Slate 800         | `#1E293B`              | Texto principal                 |
+| Slate 600         | `#475569`              | Texto secundario                |
+| Slate 50          | `#F8FAFC`              | Fondos claros                   |
+| Blanco            | `#FFFFFF`              | Tarjetas, secciones             |
 
 ## Tipografía
 

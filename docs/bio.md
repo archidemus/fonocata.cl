@@ -15,5 +15,6 @@ Soy Catalina Orellana Molnar, fonoaudióloga clínica titulada de la Universidad
 Mi enfoque principal es la entrega de un tratamiento humano, educando a las familias y adaptando cada terapia a las necesidades específicas del paciente y su entorno.
 
 **Formación especializada:**
+
 - Diplomado en Vocología — Universidad de Los Andes
 - Diplomado en Manejo de Vía Aérea Artificial — Universidad San Sebastián

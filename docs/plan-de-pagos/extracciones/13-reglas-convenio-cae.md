@@ -15,11 +15,11 @@
 
 ## Tabla de topes de ingresos para el pie
 
-| Tramo de renta anual | Comportamiento bueno (10%) | Regular (15%) | Malo (20%) |
-|----------------------|--------------------------:|--------------:|-----------:|
-| $0 – $1.000.000 | 1 UTM | 1 UTM | 1 UTM |
-| $1.000.001 – $2.000.000 | **$1.000.000** | $1.500.000 | $2.000.000 |
-| $2.000.001 – $5.000.000 | $1.500.000 | $2.250.000 | $3.000.000 |
+| Tramo de renta anual    | Comportamiento bueno (10%) | Regular (15%) | Malo (20%) |
+| ----------------------- | -------------------------: | ------------: | ---------: |
+| $0 – $1.000.000         |                      1 UTM |         1 UTM |      1 UTM |
+| $1.000.001 – $2.000.000 |             **$1.000.000** |    $1.500.000 | $2.000.000 |
+| $2.000.001 – $5.000.000 |                 $1.500.000 |    $2.250.000 | $3.000.000 |
 
 ## Cuotas y caducidad
 
@@ -29,10 +29,10 @@
 
 ## Aplicación al caso de Cata
 
-| Dato | Valor | Fuente |
-|------|-------|--------|
-| Ingreso anual año anterior | $20.822.862 | Convenio (extr. 10) |
-| Tramo aplicable | $2.000.001 – $5.000.000 *(ingreso mensual aprox)* | — |
+| Dato                       | Valor                                             | Fuente              |
+| -------------------------- | ------------------------------------------------- | ------------------- |
+| Ingreso anual año anterior | $20.822.862                                       | Convenio (extr. 10) |
+| Tramo aplicable            | $2.000.001 – $5.000.000 _(ingreso mensual aprox)_ | —                   |
 
 > ⚠️ **Nota de consistencia:** la tabla se interpreta sobre **renta mensual**. La renta anual de Cata ($20,8M) equivale a ~$1,7M/mes, que cae en el tramo **$1M–$2M** → tope de ingresos **$1.000.000** (buen comportamiento 10%). Esto explica el **pie de $1.000.000** de su propuesta.
 
