@@ -1,5 +1,7 @@
 # Plan de Rescate Financiero — Cata
 
+> **Antecedente histórico con errores documentados en INFORME-VERIFICACION.md.** Para decisiones y registro actuales, usar [Seguimiento de pagos](SEGUIMIENTO-DE-PAGOS.md), actualizado al 03/10/2026.
+
 ## 🔄 ACTUALIZACIÓN 13 de Junio 2026
 
 > **Fuentes:** Cartolas Banco de Chile (abril/mayo/junio), Estado TC Visa Dorada, Informe Crédito Consumo, Demanda TGR, Comprobante Pago Cotizaciones, Respuesta TGR Convenio CAE.

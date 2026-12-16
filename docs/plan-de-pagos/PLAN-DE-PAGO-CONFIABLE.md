@@ -1,5 +1,7 @@
 # Plan de Pago Confiable — Cata Orellana
 
+> **Antecedente histórico de junio.** Usar [Seguimiento de pagos](SEGUIMIENTO-DE-PAGOS.md), actualizado al 03/10/2026, para decisiones y registro actuales. La devolución del pie a Ignacio, la factura TC actual y el ingreso de octubre cambian estas proyecciones. No aplicar las recomendaciones de financiar otro pie ni las fechas previstas sin revisar el seguimiento vigente.
+
 **Fecha:** 14 de junio de 2026
 **Base:** antecedentes al 13/06/2026 (verificados en `INFORME-VERIFICACION.md` y carpeta `extracciones/`)
 **Reemplaza/supera** al `plan-rescate-financiero-13jun2026.md`, cuyos errores se detallan en el informe.
